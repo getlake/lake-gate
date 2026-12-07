@@ -2,6 +2,8 @@
 
 **Your agent writes the plan. A teammate approves that exact version. Then the agent builds.**
 
+> **Try it alone in 2 minutes:** `npx lake-gate init --try` (local only, nothing is posted). [Live demo](https://getlake.dev/lake-gate/app/?utm_source=github&utm_medium=readme&utm_campaign=gh-gate#/demo) · [Website](https://getlake.dev/?utm_source=github&utm_medium=readme&utm_campaign=gh-gate) · Stuck or found a bug? [Open an issue](https://github.com/getlake/lake-gate/issues/new).
+
 lake-gate is a small, free, open-source plan gate for teams using Claude Code and Cursor (other agents work through the CLI). It runs in your repo and on GitHub. There is no Lake server, no account and no telemetry.
 
 - **Plan export.** When Claude Code leaves plan mode, the plan is saved to `.lake/plans/<id>.md` with a complexity rating, a recommended model per step and a cost range.
