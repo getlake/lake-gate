@@ -1,4 +1,6 @@
 # lake-gate
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-getlake-lake-gate-a8415737/badge.svg)](https://www.tensorblock.co/mcp/servers/github-getlake-lake-gate-a8415737)
+
 
 **Your agent writes the plan. A teammate approves that exact version. Then the agent builds.**
 
